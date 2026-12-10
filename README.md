@@ -25,4 +25,12 @@
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0802-find-eventual-safe-states) |
+## Array
+|  |
+| ------- |
+| [0046-permutations](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0046-permutations) |
+## Backtracking
+|  |
+| ------- |
+| [0046-permutations](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0046-permutations) |
 <!---LeetCode Topics End-->
