@@ -42,4 +42,12 @@
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2295-replace-elements-in-an-array) |
+## Two Pointers
+|  |
+| ------- |
+| [3983-subsequence-after-one-replacement](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/3983-subsequence-after-one-replacement) |
+## String
+|  |
+| ------- |
+| [3983-subsequence-after-one-replacement](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/3983-subsequence-after-one-replacement) |
 <!---LeetCode Topics End-->
