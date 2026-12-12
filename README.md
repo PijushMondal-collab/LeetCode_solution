@@ -54,6 +54,7 @@
 ## Math
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0231-power-of-two) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
@@ -63,4 +64,12 @@
 |  |
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0231-power-of-two) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
