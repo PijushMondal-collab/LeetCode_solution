@@ -29,6 +29,7 @@
 |  |
 | ------- |
 | [0046-permutations](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0046-permutations) |
+| [0848-shifting-letters](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0848-shifting-letters) |
 | [2295-replace-elements-in-an-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Backtracking
@@ -50,6 +51,7 @@
 ## String
 |  |
 | ------- |
+| [0848-shifting-letters](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0848-shifting-letters) |
 | [1844-replace-all-digits-with-characters](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1844-replace-all-digits-with-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
@@ -78,4 +80,8 @@
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0191-number-of-1-bits) |
+## Prefix Sum
+|  |
+| ------- |
+| [0848-shifting-letters](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0848-shifting-letters) |
 <!---LeetCode Topics End-->
