@@ -30,6 +30,7 @@
 | ------- |
 | [0046-permutations](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0046-permutations) |
 | [0848-shifting-letters](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0848-shifting-letters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Backtracking
@@ -84,4 +85,12 @@
 |  |
 | ------- |
 | [0848-shifting-letters](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0848-shifting-letters) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
