@@ -5,10 +5,12 @@
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0802-find-eventual-safe-states) |
+| [1992-find-all-groups-of-farmland](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0802-find-eventual-safe-states) |
+| [1992-find-all-groups-of-farmland](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1992-find-all-groups-of-farmland) |
 ## Graph Theory
 |  |
 | ------- |
@@ -30,6 +32,7 @@
 | ------- |
 | [0046-permutations](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0046-permutations) |
 | [0848-shifting-letters](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0848-shifting-letters) |
+| [1992-find-all-groups-of-farmland](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -92,5 +95,6 @@
 ## Matrix
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
