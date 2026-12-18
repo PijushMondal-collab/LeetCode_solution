@@ -2,17 +2,17 @@ class Solution {
 public:
     vector<int> dailyTemperatures(vector<int>& temperatures) {
         int n=temperatures.size();
-        stack<pair<int,int>>st;
+        stack<int>st;
         vector<int>result(n,0);
         int count;
         for(int i=n-1;i>=0;i--){
-            while(!st.empty()&&st.top().first<=temperatures[i]){
+            while(!st.empty()&&temperatures[st.top()]<=temperatures[i]){
                 st.pop();
             }
             if(!st.empty()){
-                result[i]=st.top().second-i;
+                result[i]=st.top()-i;
             }
-            st.push({temperatures[i],i});
+            st.push(i);
         }
         return result;
     }
