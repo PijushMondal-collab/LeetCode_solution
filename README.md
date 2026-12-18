@@ -130,15 +130,25 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0042-trapping-rain-water) |
 | [0739-daily-temperatures](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0901-online-stock-span) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0042-trapping-rain-water) |
 | [0739-daily-temperatures](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0901-online-stock-span) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0207-course-schedule) |
+## Design
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0901-online-stock-span) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
