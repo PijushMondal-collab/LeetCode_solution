@@ -43,6 +43,7 @@
 | [0739-daily-temperatures](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0739-daily-temperatures) |
 | [0848-shifting-letters](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0848-shifting-letters) |
 | [1004-max-consecutive-ones-iii](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1004-max-consecutive-ones-iii) |
+| [1310-xor-queries-of-a-subarray](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1310-xor-queries-of-a-subarray) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1992-find-all-groups-of-farmland](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1992-find-all-groups-of-farmland) |
@@ -91,6 +92,7 @@
 | [0191-number-of-1-bits](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0231-power-of-two) |
 | [0461-hamming-distance](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0461-hamming-distance) |
+| [1310-xor-queries-of-a-subarray](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1310-xor-queries-of-a-subarray) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Recursion
 |  |
@@ -105,6 +107,7 @@
 | ------- |
 | [0848-shifting-letters](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0848-shifting-letters) |
 | [1004-max-consecutive-ones-iii](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1004-max-consecutive-ones-iii) |
+| [1310-xor-queries-of-a-subarray](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1310-xor-queries-of-a-subarray) |
 ## Dynamic Programming
 |  |
 | ------- |
