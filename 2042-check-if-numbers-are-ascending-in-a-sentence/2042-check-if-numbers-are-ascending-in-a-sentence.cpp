@@ -2,25 +2,25 @@ class Solution {
 public:
     bool areNumbersAscending(string s) {
         //to store the number;
-        vector<int>numbers;
-
+        // vector<int>numbers;
+        int lastseen=-1;
         string num="";
         for(int i=0;i<s.size();i++){
             if(isdigit(s[i])){
                 num+=s[i];
             }
             else if(!num.empty()){
-                numbers.push_back(stoi(num));
-                num="";
+                if(stoi(num)>lastseen){
+                    lastseen=stoi(num);
+                    num="";
+                }
+                else return false;
             }
         }
-        if(!num.empty())numbers.push_back(stoi(num));
-        // if(numbers.size()==2)return false;
-        for(int i=0;i<numbers.size()-1;i++){
-            if(numbers[i]>=numbers[i+1]){
-                return false;
-            }
+        if(!num.empty()){
+            return stoi(num)>lastseen;
         }
         return true;
+
     }
 };
