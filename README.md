@@ -46,6 +46,7 @@
 | [1310-xor-queries-of-a-subarray](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1310-xor-queries-of-a-subarray) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2295-replace-elements-in-an-array) |
@@ -69,6 +70,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0042-trapping-rain-water) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/3983-subsequence-after-one-replacement) |
 ## String
 |  |
@@ -77,6 +79,7 @@
 | [1805-number-of-different-integers-in-a-string](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1805-number-of-different-integers-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1844-replace-all-digits-with-characters) |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1945-sum-of-digits-of-string-after-convert) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
 | [3983-subsequence-after-one-replacement](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
