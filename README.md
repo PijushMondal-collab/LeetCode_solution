@@ -58,6 +58,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [1805-number-of-different-integers-in-a-string](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1805-number-of-different-integers-in-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2295-replace-elements-in-an-array) |
 ## Simulation
 |  |
@@ -72,6 +73,7 @@
 |  |
 | ------- |
 | [0848-shifting-letters](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0848-shifting-letters) |
+| [1805-number-of-different-integers-in-a-string](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1805-number-of-different-integers-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1844-replace-all-digits-with-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
