@@ -49,6 +49,7 @@
 | [1992-find-all-groups-of-farmland](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2295-replace-elements-in-an-array) |
+| [2971-find-polygon-with-the-largest-perimeter](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Backtracking
 |  |
@@ -81,10 +82,12 @@
 ## Greedy
 |  |
 | ------- |
+| [2971-find-polygon-with-the-largest-perimeter](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
+| [2971-find-polygon-with-the-largest-perimeter](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Bit Manipulation
 |  |
@@ -108,6 +111,7 @@
 | [0848-shifting-letters](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0848-shifting-letters) |
 | [1004-max-consecutive-ones-iii](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1004-max-consecutive-ones-iii) |
 | [1310-xor-queries-of-a-subarray](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1310-xor-queries-of-a-subarray) |
+| [2971-find-polygon-with-the-largest-perimeter](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -154,4 +158,8 @@
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0901-online-stock-span) |
+## Polygons
+|  |
+| ------- |
+| [2971-find-polygon-with-the-largest-perimeter](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 <!---LeetCode Topics End-->
