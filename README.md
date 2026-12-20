@@ -49,6 +49,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2104-sum-of-subarray-ranges](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2295-replace-elements-in-an-array) |
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -147,6 +148,7 @@
 | [0739-daily-temperatures](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0901-online-stock-span) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [2104-sum-of-subarray-ranges](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -154,6 +156,7 @@
 | [0739-daily-temperatures](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0901-online-stock-span) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [2104-sum-of-subarray-ranges](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2104-sum-of-subarray-ranges) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
