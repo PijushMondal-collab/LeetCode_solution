@@ -41,6 +41,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0046-permutations) |
+| [0169-majority-element](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0169-majority-element) |
 | [0540-single-element-in-a-sorted-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0540-single-element-in-a-sorted-array) |
 | [0739-daily-temperatures](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0739-daily-temperatures) |
 | [0848-shifting-letters](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0848-shifting-letters) |
@@ -63,6 +64,7 @@
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0127-word-ladder) |
+| [0169-majority-element](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0169-majority-element) |
 | [1805-number-of-different-integers-in-a-string](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1805-number-of-different-integers-in-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2295-replace-elements-in-an-array) |
 ## Simulation
@@ -100,6 +102,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0169-majority-element) |
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Bit Manipulation
@@ -117,6 +120,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0191-number-of-1-bits) |
 ## Prefix Sum
 |  |
@@ -182,4 +186,12 @@
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0127-word-ladder) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
