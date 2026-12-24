@@ -102,6 +102,7 @@
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0319-bulb-switcher) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
@@ -222,4 +223,8 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0144-binary-tree-preorder-traversal) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
