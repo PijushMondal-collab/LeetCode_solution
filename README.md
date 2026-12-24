@@ -8,6 +8,7 @@
 | [0100-same-tree](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0110-balanced-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0144-binary-tree-preorder-traversal) |
 | [0207-course-schedule](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0210-course-schedule-ii) |
@@ -144,6 +145,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0042-trapping-rain-water) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0124-binary-tree-maximum-path-sum) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2262-total-appeal-of-a-string) |
@@ -215,6 +217,7 @@
 | [0100-same-tree](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0110-balanced-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0144-binary-tree-preorder-traversal) |
 | [0543-diameter-of-binary-tree](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
@@ -224,6 +227,7 @@
 | [0100-same-tree](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0110-balanced-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0144-binary-tree-preorder-traversal) |
 | [0543-diameter-of-binary-tree](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0543-diameter-of-binary-tree) |
 ## Brainteaser
@@ -233,5 +237,6 @@
 ## DP on Trees
 |  |
 | ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
