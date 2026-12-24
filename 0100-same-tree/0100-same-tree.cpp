@@ -9,25 +9,12 @@
  *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
  * };
  */
-
- //12000  10200
 class Solution {
 public:
-    void traverse(TreeNode* r,vector<int>&ttr){
-        if(r==NULL){
-            ttr.push_back(INT_MAX);
-            return;
-        }
-        ttr.push_back(r->val);
-        traverse(r->left,ttr);
-        traverse(r->right,ttr);
-
-    }
     bool isSameTree(TreeNode* p, TreeNode* q) {
-        vector<int>ptraversal;
-        vector<int>qtraversal;
-        traverse(p, ptraversal);
-        traverse(q, qtraversal);
-        return ptraversal==qtraversal;
+        if(p==NULL||q==NULL){
+            return p==q;
+        }
+        return (p->val==q->val)&& isSameTree(p->left,q->left)&& isSameTree(p->right,q->right);
     }
 };
