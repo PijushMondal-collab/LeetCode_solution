@@ -11,6 +11,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0144-binary-tree-preorder-traversal) |
 | [0207-course-schedule](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0210-course-schedule-ii) |
+| [0543-diameter-of-binary-tree](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0543-diameter-of-binary-tree) |
 | [0802-find-eventual-safe-states](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0802-find-eventual-safe-states) |
 | [1992-find-all-groups-of-farmland](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
@@ -215,6 +216,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0144-binary-tree-preorder-traversal) |
+| [0543-diameter-of-binary-tree](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -223,8 +225,13 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0144-binary-tree-preorder-traversal) |
+| [0543-diameter-of-binary-tree](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0543-diameter-of-binary-tree) |
 ## Brainteaser
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0319-bulb-switcher) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
