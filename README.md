@@ -4,6 +4,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0094-binary-tree-inorder-traversal) |
 | [0207-course-schedule](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0210-course-schedule-ii) |
 | [0802-find-eventual-safe-states](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0802-find-eventual-safe-states) |
@@ -157,6 +158,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0042-trapping-rain-water) |
+| [0094-binary-tree-inorder-traversal](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0094-binary-tree-inorder-traversal) |
 | [0739-daily-temperatures](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0901-online-stock-span) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
@@ -197,4 +199,12 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0169-majority-element) |
+## Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0094-binary-tree-inorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0094-binary-tree-inorder-traversal) |
 <!---LeetCode Topics End-->
