@@ -72,6 +72,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0076-minimum-window-substring) |
 | [0127-word-ladder](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0127-word-ladder) |
 | [0169-majority-element](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0169-majority-element) |
 | [1805-number-of-different-integers-in-a-string](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1805-number-of-different-integers-in-a-string) |
@@ -91,6 +92,7 @@
 ## String
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0076-minimum-window-substring) |
 | [0127-word-ladder](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0127-word-ladder) |
 | [0848-shifting-letters](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0848-shifting-letters) |
 | [1805-number-of-different-integers-in-a-string](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1805-number-of-different-integers-in-a-string) |
@@ -157,6 +159,7 @@
 ## Sliding Window
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0076-minimum-window-substring) |
 | [1004-max-consecutive-ones-iii](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1004-max-consecutive-ones-iii) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 ## Binary Search
