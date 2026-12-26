@@ -23,6 +23,7 @@
 | [0127-word-ladder](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0127-word-ladder) |
 | [0207-course-schedule](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0210-course-schedule-ii) |
+| [0433-minimum-genetic-mutation](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0433-minimum-genetic-mutation) |
 | [0802-find-eventual-safe-states](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0802-find-eventual-safe-states) |
 | [1992-find-all-groups-of-farmland](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1992-find-all-groups-of-farmland) |
 ## Graph Theory
@@ -76,6 +77,7 @@
 | [0076-minimum-window-substring](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0076-minimum-window-substring) |
 | [0127-word-ladder](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0127-word-ladder) |
 | [0169-majority-element](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0169-majority-element) |
+| [0433-minimum-genetic-mutation](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0433-minimum-genetic-mutation) |
 | [1805-number-of-different-integers-in-a-string](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1805-number-of-different-integers-in-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2295-replace-elements-in-an-array) |
@@ -95,6 +97,7 @@
 | ------- |
 | [0076-minimum-window-substring](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0076-minimum-window-substring) |
 | [0127-word-ladder](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0127-word-ladder) |
+| [0433-minimum-genetic-mutation](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0433-minimum-genetic-mutation) |
 | [0848-shifting-letters](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0848-shifting-letters) |
 | [1805-number-of-different-integers-in-a-string](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1805-number-of-different-integers-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1844-replace-all-digits-with-characters) |
@@ -208,6 +211,7 @@
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0127-word-ladder) |
+| [0433-minimum-genetic-mutation](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0433-minimum-genetic-mutation) |
 ## Counting
 |  |
 | ------- |
