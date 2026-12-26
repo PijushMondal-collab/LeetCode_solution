@@ -66,6 +66,7 @@
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2104-sum-of-subarray-ranges](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2295-replace-elements-in-an-array) |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -83,6 +84,7 @@
 | [1805-number-of-different-integers-in-a-string](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1805-number-of-different-integers-in-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2295-replace-elements-in-an-array) |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 ## Simulation
 |  |
@@ -95,6 +97,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0042-trapping-rain-water) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [3983-subsequence-after-one-replacement](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/3983-subsequence-after-one-replacement) |
 ## String
 |  |
