@@ -62,6 +62,7 @@
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1992-find-all-groups-of-farmland) |
+| [2022-convert-1d-array-into-2d-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2104-sum-of-subarray-ranges](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2295-replace-elements-in-an-array) |
@@ -85,6 +86,7 @@
 |  |
 | ------- |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1945-sum-of-digits-of-string-after-convert) |
+| [2022-convert-1d-array-into-2d-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2295-replace-elements-in-an-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2295-replace-elements-in-an-array) |
 ## Two Pointers
 |  |
@@ -160,6 +162,7 @@
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0074-search-a-2d-matrix) |
 | [1992-find-all-groups-of-farmland](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1992-find-all-groups-of-farmland) |
+| [2022-convert-1d-array-into-2d-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Sliding Window
 |  |
