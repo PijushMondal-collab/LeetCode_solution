@@ -50,6 +50,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0046-permutations) |
+| [0074-search-a-2d-matrix](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0074-search-a-2d-matrix) |
 | [0169-majority-element](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0169-majority-element) |
 | [0540-single-element-in-a-sorted-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0540-single-element-in-a-sorted-array) |
 | [0739-daily-temperatures](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0739-daily-temperatures) |
@@ -154,6 +155,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0074-search-a-2d-matrix) |
 | [1992-find-all-groups-of-farmland](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Sliding Window
@@ -165,6 +167,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0074-search-a-2d-matrix) |
 | [0540-single-element-in-a-sorted-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0540-single-element-in-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1004-max-consecutive-ones-iii) |
 ## Stack
