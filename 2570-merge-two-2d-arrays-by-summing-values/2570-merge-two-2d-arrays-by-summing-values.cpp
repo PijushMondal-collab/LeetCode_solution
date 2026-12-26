@@ -1,7 +1,7 @@
 class Solution {
 public:
     vector<vector<int>> mergeArrays(vector<vector<int>>& nums1, vector<vector<int>>& nums2) {
-        map<int,int>mpp;
+        vector<int>mpp(10002,0);
         for(auto & x:nums1){
             mpp[x[0]]+=x[1];
         }
@@ -10,8 +10,10 @@ public:
         }
 
         vector<vector<int>>res;
-        for(auto x:mpp){
-            res.push_back({x.first,x.second});
+        for(int i=0;i<mpp.size();i++){
+            if(mpp[i]>0){
+                res.push_back({i,mpp[i]});
+            }
         }
         return res;
     }
