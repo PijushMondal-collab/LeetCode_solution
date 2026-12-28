@@ -74,6 +74,7 @@
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Backtracking
 |  |
 | ------- |
@@ -158,6 +159,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1004-max-consecutive-ones-iii) |
 | [1310-xor-queries-of-a-subarray](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1310-xor-queries-of-a-subarray) |
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2971-find-polygon-with-the-largest-perimeter) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Dynamic Programming
 |  |
 | ------- |
