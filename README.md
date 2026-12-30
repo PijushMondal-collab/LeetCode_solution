@@ -112,6 +112,7 @@
 | [0076-minimum-window-substring](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0076-minimum-window-substring) |
 | [0127-word-ladder](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0127-word-ladder) |
 | [0433-minimum-genetic-mutation](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0433-minimum-genetic-mutation) |
+| [0459-repeated-substring-pattern](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0459-repeated-substring-pattern) |
 | [0848-shifting-letters](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0848-shifting-letters) |
 | [1805-number-of-different-integers-in-a-string](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1805-number-of-different-integers-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1844-replace-all-digits-with-characters) |
@@ -273,4 +274,16 @@
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0543-diameter-of-binary-tree) |
+## String Matching
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0459-repeated-substring-pattern) |
+## Z Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0459-repeated-substring-pattern) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0459-repeated-substring-pattern) |
 <!---LeetCode Topics End-->
