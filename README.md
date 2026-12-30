@@ -86,6 +86,7 @@
 | [0076-minimum-window-substring](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0076-minimum-window-substring) |
 | [0127-word-ladder](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0127-word-ladder) |
 | [0169-majority-element](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0169-majority-element) |
+| [0187-repeated-dna-sequences](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0187-repeated-dna-sequences) |
 | [0433-minimum-genetic-mutation](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0433-minimum-genetic-mutation) |
 | [1805-number-of-different-integers-in-a-string](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1805-number-of-different-integers-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -111,6 +112,7 @@
 | ------- |
 | [0076-minimum-window-substring](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0076-minimum-window-substring) |
 | [0127-word-ladder](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0127-word-ladder) |
+| [0187-repeated-dna-sequences](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0187-repeated-dna-sequences) |
 | [0433-minimum-genetic-mutation](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0433-minimum-genetic-mutation) |
 | [0459-repeated-substring-pattern](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0459-repeated-substring-pattern) |
 | [0848-shifting-letters](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0848-shifting-letters) |
@@ -142,6 +144,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0187-repeated-dna-sequences](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0187-repeated-dna-sequences) |
 | [0191-number-of-1-bits](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0231-power-of-two) |
 | [0461-hamming-distance](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0461-hamming-distance) |
@@ -183,6 +186,7 @@
 |  |
 | ------- |
 | [0076-minimum-window-substring](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0076-minimum-window-substring) |
+| [0187-repeated-dna-sequences](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0187-repeated-dna-sequences) |
 | [1004-max-consecutive-ones-iii](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1004-max-consecutive-ones-iii) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 ## Binary Search
@@ -281,9 +285,22 @@
 ## Z Algorithm
 |  |
 | ------- |
+| [0187-repeated-dna-sequences](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0187-repeated-dna-sequences) |
 | [0459-repeated-substring-pattern](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0459-repeated-substring-pattern) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0459-repeated-substring-pattern) |
+## Rolling Hash
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0187-repeated-dna-sequences) |
+## Hash Function
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0187-repeated-dna-sequences) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0187-repeated-dna-sequences) |
 <!---LeetCode Topics End-->
