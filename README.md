@@ -67,6 +67,7 @@
 | [1310-xor-queries-of-a-subarray](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1310-xor-queries-of-a-subarray) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2022-convert-1d-array-into-2d-array) |
@@ -209,6 +210,7 @@
 | [0739-daily-temperatures](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0901-online-stock-span) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2104-sum-of-subarray-ranges](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Stack
 |  |
@@ -217,6 +219,7 @@
 | [0739-daily-temperatures](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0901-online-stock-span) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2104-sum-of-subarray-ranges](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2104-sum-of-subarray-ranges) |
 ## Directed Acyclic Graph
 |  |
