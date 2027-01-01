@@ -58,6 +58,7 @@
 | [0042-trapping-rain-water](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0046-permutations) |
 | [0074-search-a-2d-matrix](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0074-search-a-2d-matrix) |
+| [0075-sort-colors](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0169-majority-element) |
 | [0540-single-element-in-a-sorted-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0540-single-element-in-a-sorted-array) |
 | [0739-daily-temperatures](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0739-daily-temperatures) |
@@ -108,6 +109,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0042-trapping-rain-water) |
+| [0075-sort-colors](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0075-sort-colors) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [3983-subsequence-after-one-replacement](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/3983-subsequence-after-one-replacement) |
@@ -142,6 +144,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0169-majority-element) |
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -315,4 +318,12 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0278-first-bad-version) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
