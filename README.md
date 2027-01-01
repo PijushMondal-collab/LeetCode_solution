@@ -197,6 +197,7 @@
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0074-search-a-2d-matrix) |
+| [0278-first-bad-version](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0278-first-bad-version) |
 | [0540-single-element-in-a-sorted-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0540-single-element-in-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1004-max-consecutive-ones-iii) |
 ## Stack
@@ -307,4 +308,8 @@
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0187-repeated-dna-sequences) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
