@@ -93,6 +93,7 @@
 | [0169-majority-element](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0169-majority-element) |
 | [0187-repeated-dna-sequences](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0187-repeated-dna-sequences) |
 | [0433-minimum-genetic-mutation](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0433-minimum-genetic-mutation) |
+| [1796-second-largest-digit-in-a-string](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1796-second-largest-digit-in-a-string) |
 | [1805-number-of-different-integers-in-a-string](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1805-number-of-different-integers-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/2262-total-appeal-of-a-string) |
@@ -122,6 +123,7 @@
 | [0433-minimum-genetic-mutation](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0433-minimum-genetic-mutation) |
 | [0459-repeated-substring-pattern](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0459-repeated-substring-pattern) |
 | [0848-shifting-letters](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/0848-shifting-letters) |
+| [1796-second-largest-digit-in-a-string](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1796-second-largest-digit-in-a-string) |
 | [1805-number-of-different-integers-in-a-string](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1805-number-of-different-integers-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1844-replace-all-digits-with-characters) |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/PijushMondal-collab/LeetCode_solution/tree/master/1945-sum-of-digits-of-string-after-convert) |
